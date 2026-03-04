@@ -109,6 +109,10 @@ Found a prompt that works better for your workflow? Open a PR.
 
 Rules stay at 5 — that's a feature, not a bug. Contributions welcome for new scenario prompts, usage tips, and real-world results.
 
+## Related
+
+- [skill-sanitizer](https://github.com/cyberxuan-XBX/skill-sanitizer) — Security scanner for AI skill files. If you're building with Claude Code, run your skills through it first.
+
 ## License
 
 MIT
