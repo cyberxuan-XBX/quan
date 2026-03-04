@@ -119,6 +119,6 @@ Good AI collaboration works the same way. The output is only as clean as the sou
 
 ---
 
-*Quan Framework — by [X.B.X](https://github.com/xbx-cyber)*
+*Quan Framework — by [X.B.X](https://github.com/cyberxuan-XBX)*
 
 > "The biggest variable in your AI's output quality is not the model. It's you."

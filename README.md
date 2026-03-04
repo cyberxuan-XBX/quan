@@ -1,4 +1,4 @@
-# Quan 泉
+# Quan 泉 v1.0
 
 **Stop tuning your AI. Start tuning your conversation.**
 
@@ -62,6 +62,8 @@ Grab a ready-to-use prompt for your specific use case:
 
 Each prompt is self-contained — copy, paste, and go. They all share the same underlying principles (decision tiers, attempt limits, honest uncertainty) tuned for different workflows.
 
+Mix and match — these prompts compose. Start with Research Partner to explore, switch to Writing Partner to publish. They speak the same language.
+
 ### Want to understand why each rule works?
 
 Read the full explanation: [quan-framework.md](quan-framework.md)
@@ -76,6 +78,8 @@ Quan makes the **conversation** better. The difference:
 - Quan: "Stop after 3 failures. Tell me what you actually don't know."
 
 One performs. The other collaborates.
+
+Discovery sticks. Being told doesn't. Quan prompts are designed to make your AI *ask you back* — not just answer.
 
 ## Works With
 
@@ -101,9 +105,9 @@ Because you'll actually use 5 rules. You won't use 50.
 
 ## Contributing
 
-Found a rule that improves your AI output? Open a PR.
+Found a prompt that works better for your workflow? Open a PR.
 
-The best contributions come from real usage — not theory. Show what you tried, what happened, and what worked.
+Rules stay at 5 — that's a feature, not a bug. Contributions welcome for new scenario prompts, usage tips, and real-world results.
 
 ## License
 
@@ -111,6 +115,8 @@ MIT
 
 ---
 
-*Built by [X.B.X](https://github.com/xbx-cyber) — from a small engineering firm in Taiwan, where we run 14 local LLMs and have strong opinions about AI collaboration.*
+*Built by [X.B.X](https://github.com/cyberxuan-XBX) — from a small engineering firm in Taiwan, where we run 14 local LLMs and have strong opinions about AI collaboration.*
 
 > "The biggest variable in your AI's output quality is not the model. It's you."
+
+> 「靈魂是眼淚的重量。」 — *The soul weighs what tears weigh.*
